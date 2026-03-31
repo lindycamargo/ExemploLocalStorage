@@ -1,0 +1,45 @@
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Carrinho com login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1 id="title">Carrinho</h1>
+
+      <div id="acessar-form">
+        <input type="text" id="username" placeholder="Usuário" />
+        <input type="password" id="password" placeholder="Senha" />
+        <button id="acessar-btn">Acessar</button>
+      </div>
+
+      <section id="carrinho-container" class="hidden">
+        <header id="header-carrinho">
+          <h2 id="boas-vindas"></h2>
+          <button id="sair-btn"><i class="fa-solid fa-arrow-left"></i></button>
+        </header>
+
+        <div id="carrinho-form">
+          <h2 id="title-carrinho">Produto</h2>
+          <input type="text" id="item-nome" placeholder="Nome" />
+          <input type="number" id="item-preco" placeholder="Preço" />
+          <button id="adicionar-item">Adicionar</button>
+        </div>
+
+        <ul id="lista"></ul>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
