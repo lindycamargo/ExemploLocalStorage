@@ -29,7 +29,7 @@ const atualizarLista = () => {
   produtos.forEach((produto,index) => {
     let produtoContainer = document.createElement("li");
 
-    produtoContainer.innerHTML = "Nome: ${produto.nome} Preço: R$${produto.preco}";
+    produtoContainer.innerHTML = `Nome: ${produto.nome} Preço: R$${produto.preco}`;
 
     const btnRemover = document.createElement("button");
     btnRemover.classList.add('btnRemover');
@@ -49,7 +49,7 @@ const atualizar = () => {
     formAcessar.classList.add("hidden");
     tituloContainer.classList.add("hidden");
     carrinhoContainer.classList.remove("hidden");
-    boasVindas.innerHTML = "Olá, ${nomeUsuario}!";
+    boasVindas.innerHTML = `Olá, ${nomeUsuario}!`;
   } else {
     formAcessar.classList.remove("hidden");
     tituloContainer.classList.remove("hidden");
